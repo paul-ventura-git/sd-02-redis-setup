@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario con Redis</title>
+</head>
+<body>
+  <h1>Guardar mensaje en Redis</h1>
+
+  <form action="/guardar" method="POST">
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>Mensaje:</label><br>
+    <textarea name="mensaje" required></textarea><br><br>
+
+    <button type="submit">Guardar</button>
+  </form>
+</body>
+</html>
